@@ -384,3 +384,100 @@ body {
         padding: 25px 22px;
     }
 }
+
+/* Education Section */
+
+.education {
+    padding: 100px 10%;
+    background: #ffffff;
+}
+
+.education-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.education-heading h2 {
+    font-size: 42px;
+    color: #172033;
+}
+
+.education-heading h2 span {
+    color: #b58b49;
+}
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.education-card {
+    padding: 35px 28px;
+    background: #f8f9fb;
+    border: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.education-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #172033;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.education-card h3 {
+    font-size: 19px;
+    color: #172033;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.education-card h4 {
+    color: #b58b49;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.education-card p {
+    color: #687386;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.education-status {
+    display: inline-block;
+    padding: 7px 13px;
+    background: #f0e8d9;
+    color: #94713a;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Education Mobile Design */
+
+@media (max-width: 768px) {
+    .education {
+        padding: 70px 7%;
+    }
+
+    .education-heading h2 {
+        font-size: 32px;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+}
