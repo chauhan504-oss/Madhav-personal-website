@@ -284,3 +284,103 @@ body {
         gap: 30px;
     }
 }
+
+/* Professional Experience Section */
+
+.experience {
+    padding: 100px 10%;
+    background: #f8f9fb;
+}
+
+.experience-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.experience-heading h2 {
+    font-size: 42px;
+    color: #172033;
+    margin-bottom: 15px;
+}
+
+.experience-heading h2 span {
+    color: #b58b49;
+}
+
+.experience-subtitle {
+    color: #687386;
+    font-size: 16px;
+}
+
+.experience-card {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 35px 40px;
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-left: 4px solid #b58b49;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.experience-year {
+    color: #b58b49;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.experience-card h3 {
+    color: #172033;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.experience-card h4 {
+    color: #687386;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.experience-card p {
+    color: #687386;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.experience-tags span {
+    background: #f5f1e9;
+    color: #94713a;
+    padding: 8px 13px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+/* Experience Mobile Design */
+
+@media (max-width: 768px) {
+    .experience {
+        padding: 70px 7%;
+    }
+
+    .experience-heading h2 {
+        font-size: 34px;
+    }
+
+    .experience-card {
+        padding: 25px 22px;
+    }
+}
