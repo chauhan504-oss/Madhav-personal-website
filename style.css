@@ -682,3 +682,26 @@ body {
         justify-content: center;
     }
 }
+
+/* Social Media Icon Design */
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #172033;
+    border: 1px solid #dfe2e8;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #b58b49;
+    color: #ffffff;
+    border-color: #b58b49;
+    transform: translateY(-5px);
+}
