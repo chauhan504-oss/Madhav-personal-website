@@ -974,3 +974,64 @@ body {
   padding-top: 15px !important;
   margin-top: 0 !important;
 }
+/* TRAVEL PHOTO GALLERY */
+
+.gallery-page {
+  display: none;
+  min-height: 80vh;
+  padding: 70px 20px;
+  background: #ffffff;
+  color: #1b2438;
+}
+
+.gallery-page:target {
+  display: block;
+}
+
+.gallery-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.back-link {
+  display: inline-block;
+  color: #b58b45;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.gallery-page h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+  color: #1b2438;
+}
+
+.gallery-page p {
+  color: #687080;
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #e7e8ec;
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    height: 250px;
+  }
+}
