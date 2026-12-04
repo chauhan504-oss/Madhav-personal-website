@@ -464,7 +464,13 @@
     <h2>Annapurna Base Camp</h2>
     <p>Beautiful memories from my Annapurna Base Camp journey.</p>
 
-    <div class="gallery-grid">
+    <div id="photoViewer" class="photo-viewer">
+  <div class="photo-viewer-content">
+    <button class="photo-close" onclick="closePhoto()">×</button>
+    <img id="largePhoto" src="" alt="Travel photo">
+  </div>
+</div>
+      <div class="gallery-grid">
   <img src="images/abc1.jpeg" alt="Annapurna Base Camp Photo 1" onclick="openPhoto(this)">
   <img src="images/abc2.jpeg" alt="Annapurna Base Camp Photo 2" onclick="openPhoto(this)">
   <img src="images/abc3.jpeg" alt="Annapurna Base Camp Photo 3" onclick="openPhoto(this)">
