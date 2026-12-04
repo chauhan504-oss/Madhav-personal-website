@@ -1093,3 +1093,21 @@ body {
   font-size: 26px;
   cursor: pointer;
 }
+.extra-travel-item {
+  display: none !important;
+}
+
+.travel-more-btn {
+  background: transparent;
+  border: none;
+  color: #1b2438;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 0;
+  margin-top: 5px;
+}
+
+.travel-more-btn:hover {
+  color: #c49a45;
+}
