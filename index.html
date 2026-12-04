@@ -471,9 +471,11 @@
   <img src="images/abc4.jpeg" alt="Annapurna Base Camp Photo 4" onclick="openPhoto(this)">
 </div>
 
-<div id="photoViewer" class="photo-viewer" onclick="closePhoto()">
-  <span class="photo-close">&times;</span>
-  <img id="largePhoto" src="" alt="Travel photo">
+<div id="photoViewer" class="photo-viewer">
+  <div class="photo-viewer-content">
+    <button class="photo-close" onclick="closePhoto()">×</button>
+    <img id="largePhoto" src="" alt="Travel photo">
+  </div>
 </div>
 
   </div>
