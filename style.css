@@ -962,3 +962,15 @@ body {
   background: #ffffff !important;
   border: 1px solid #e5e7eb;
 }
+
+/* Reduce Travel and Contact Gap */
+
+#travel {
+  padding-bottom: 10px !important;
+  margin-bottom: 0 !important;
+}
+
+#contact {
+  padding-top: 15px !important;
+  margin-top: 0 !important;
+}
