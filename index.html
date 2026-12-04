@@ -478,5 +478,16 @@
 
   </div>
 </section>
+    <script>
+function openPhoto(photo) {
+  document.getElementById("largePhoto").src = photo.src;
+  document.getElementById("photoViewer").style.display = "flex";
+}
+
+function closePhoto() {
+  document.getElementById("photoViewer").style.display = "none";
+}
+</script>
+
 </body>
 </html>
