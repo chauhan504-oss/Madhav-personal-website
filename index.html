@@ -480,14 +480,22 @@
 
   </div>
 </section>
-    function openPhoto(photo) {
+    <script>
+function openPhoto(photo) {
   const viewer = document.getElementById("photoViewer");
+  const grid = document.querySelector(".gallery-grid");
+
   document.getElementById("largePhoto").src = photo.src;
+
+  grid.parentNode.insertBefore(viewer, grid);
+
   viewer.style.display = "block";
-  viewer.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function closePhoto() {
+  document.getElementById("photoViewer").style.display = "none";
+}
+</script>{
   document.getElementById("photoViewer").style.display = "none";
 }
 
