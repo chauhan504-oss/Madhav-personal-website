@@ -829,3 +829,62 @@ body {
         font-size: 30px;
     }
 }
+
+.travel-section {
+  padding: 70px 20px;
+  text-align: center;
+  background: #f8f9fc;
+  color: #1b2438;
+}
+
+.travel-section h2 {
+  font-size: 36px;
+  color: #1b2438;
+  margin-bottom: 12px;
+}
+
+.travel-section > p {
+  color: #687080;
+}
+
+.travel-box {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.travel-box h3 {
+  color: #b58b45;
+  margin-bottom: 20px;
+}
+
+.travel-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.travel-list a {
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  color: #1b2438;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.travel-list a:hover {
+  background: #1b2438;
+  color: #ffffff;
+  border-color: #b58b45;
+}
+
+@media(max-width:600px) {
+  .travel-list {
+    grid-template-columns: 1fr;
+  }
+}
