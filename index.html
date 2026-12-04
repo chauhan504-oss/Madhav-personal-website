@@ -293,5 +293,85 @@
     Chat on WhatsApp
 </a>
 
+<!-- TRAVEL & MEMORIES SECTION -->
+<section id="travel" class="travel-section">
+  <h2>Travel & Memories</h2>
+  <p>Every journey leaves a beautiful memory.</p>
+
+  <div class="travel-box">
+    <h3>My Travel Memories</h3>
+    <div class="travel-list">
+      <a href="#abc">Annapurna Base Camp ↗</a>
+      <a href="#tilicho">Tilicho Lake ↗</a>
+      <a href="#mardi">Mardi Himal ↗</a>
+      <a href="#shimla">Shimla ↗</a>
+    </div>
+  </div>
+
+  <div class="travel-box">
+    <h3>My Travel Wishlist</h3>
+    <div class="travel-list">
+      <a href="#everest">Everest Base Camp</a>
+      <a href="#manaslu">Manaslu Circuit</a>
+      <a href="#bhutan">Bhutan</a>
+      <a href="#thailand">Thailand</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.travel-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: #ffffff;
+  color: #222;
+}
+
+.travel-section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.travel-box {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 25px;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.travel-box h3 {
+  margin-bottom: 18px;
+  color: #26916b;
+}
+
+.travel-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.travel-list a {
+  padding: 15px;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.travel-list a:hover {
+  background: #26916b;
+  color: white;
+}
+
+@media(max-width:600px) {
+  .travel-list {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
 </body>
 </html>
