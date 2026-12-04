@@ -888,3 +888,16 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Reduce Space Between Travel and Contact */
+
+.travel-section {
+  padding-bottom: 30px !important;
+  margin-bottom: 0 !important;
+}
+
+#contact,
+.contact-section {
+  padding-top: 50px !important;
+  margin-top: 0 !important;
+}
