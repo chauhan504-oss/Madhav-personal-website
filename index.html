@@ -480,16 +480,16 @@
 
   </div>
 </section>
-    <script>
-function openPhoto(photo) {
+    function openPhoto(photo) {
+  const viewer = document.getElementById("photoViewer");
   document.getElementById("largePhoto").src = photo.src;
-  document.getElementById("photoViewer").style.display = "flex";
+  viewer.style.display = "block";
+  viewer.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function closePhoto() {
   document.getElementById("photoViewer").style.display = "none";
 }
-</script>
 
 </body>
 </html>
