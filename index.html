@@ -294,83 +294,164 @@
 </a>
 
 <!-- TRAVEL & MEMORIES SECTION -->
+
 <section id="travel" class="travel-section">
-  <h2>Travel & Memories</h2>
-  <p>Every journey leaves a beautiful memory.</p>
 
-  <div class="travel-box">
-    <h3>My Travel Memories</h3>
-    <div class="travel-list">
-      <a href="#abc">Annapurna Base Camp ↗</a>
-      <a href="#tilicho">Tilicho Lake ↗</a>
-      <a href="#mardi">Mardi Himal ↗</a>
-      <a href="#shimla">Shimla ↗</a>
-    </div>
-  </div>
+  <div class="travel-container">
 
-  <div class="travel-box">
-    <h3>My Travel Wishlist</h3>
-    <div class="travel-list">
-      <a href="#everest">Everest Base Camp</a>
-      <a href="#manaslu">Manaslu Circuit</a>
-      <a href="#bhutan">Bhutan</a>
-      <a href="#thailand">Thailand</a>
+    <span class="travel-subtitle">MY JOURNEY & EXPERIENCES</span>
+
+    <h2>Travel & Memories</h2>
+
+    <p class="travel-description">
+      Every journey has a story, and every place leaves a beautiful memory.
+    </p>
+
+    <!-- MY TRAVEL MEMORIES -->
+
+    <div class="travel-box">
+      <h3>My Travel Memories</h3>
+      <p class="box-description">
+        Beautiful places I have visited and unforgettable memories.
+      </p>
+
+      <div class="travel-list">
+        <a href="#abc">Annapurna Base Camp <span>↗</span></a>
+        <a href="#tilicho">Tilicho Lake <span>↗</span></a>
+        <a href="#mardi">Mardi Himal <span>↗</span></a>
+        <a href="#shimla">Shimla, India <span>↗</span></a>
+      </div>
     </div>
+
+    <!-- MY TRAVEL WISHLIST -->
+
+    <div class="travel-box">
+      <h3>My Travel Wishlist</h3>
+      <p class="box-description">
+        Places I dream of exploring in the future.
+      </p>
+
+      <div class="travel-list">
+        <a href="#everest">Everest Base Camp <span>↗</span></a>
+        <a href="#manaslu">Manaslu Circuit <span>↗</span></a>
+        <a href="#bhutan">Bhutan <span>↗</span></a>
+        <a href="#thailand">Thailand <span>↗</span></a>
+      </div>
+    </div>
+
   </div>
 </section>
 
 <style>
+
 .travel-section {
-  padding: 60px 20px;
+  padding: 80px 20px;
+  background: #f8f9fc;
+  color: #1b2438;
   text-align: center;
-  background: #ffffff;
-  color: #222;
+}
+
+.travel-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.travel-subtitle {
+  color: #b58b45;
+  letter-spacing: 4px;
+  font-size: 13px;
+  font-weight: 700;
 }
 
 .travel-section h2 {
-  font-size: 32px;
-  margin-bottom: 10px;
+  font-size: 38px;
+  color: #1b2438;
+  margin: 15px 0;
+  font-weight: 700;
+}
+
+.travel-description {
+  color: #687080;
+  font-size: 16px;
+  margin-bottom: 45px;
 }
 
 .travel-box {
-  max-width: 750px;
-  margin: 30px auto;
-  padding: 25px;
-  border: 1px solid #eeeeee;
+  background: #ffffff;
+  padding: 35px;
+  margin: 25px auto;
+  border: 1px solid #e7e8ec;
   border-radius: 12px;
   text-align: left;
+  box-shadow: 0 5px 20px rgba(27,36,56,0.04);
 }
 
 .travel-box h3 {
-  margin-bottom: 18px;
-  color: #26916b;
+  color: #b58b45;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.box-description {
+  color: #687080;
+  margin-bottom: 22px;
+  font-size: 14px;
 }
 
 .travel-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  gap: 15px;
 }
 
 .travel-list a {
-  padding: 15px;
-  border: 1px solid #eeeeee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  background: #f8f9fc;
+  border: 1px solid #e5e7eb;
   border-radius: 8px;
-  color: #333;
+  color: #1b2438;
   text-decoration: none;
+  font-weight: 600;
   transition: 0.3s;
 }
 
-.travel-list a:hover {
-  background: #26916b;
-  color: white;
+.travel-list a span {
+  color: #b58b45;
+  font-size: 20px;
 }
 
-@media(max-width:600px) {
+.travel-list a:hover {
+  background: #1b2438;
+  color: #ffffff;
+  border-color: #b58b45;
+  transform: translateY(-3px);
+}
+
+.travel-list a:hover span {
+  color: #d5ad67;
+}
+
+@media (max-width: 600px) {
+  .travel-section {
+    padding: 55px 15px;
+  }
+
+  .travel-section h2 {
+    font-size: 29px;
+  }
+
+  .travel-box {
+    padding: 22px;
+  }
+
   .travel-list {
     grid-template-columns: 1fr;
   }
 }
+
 </style>
 
 </body>
