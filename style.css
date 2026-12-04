@@ -1093,10 +1093,9 @@ body {
   font-size: 26px;
   cursor: pointer;
 }
-.extra-travel-item {
+.travel-list a.extra-travel-item {
   display: none !important;
 }
-
 .travel-more-btn {
   background: transparent;
   border: none;
