@@ -509,14 +509,17 @@
 
   </div>
 </section>
-    <script>
+   <script>
 function openPhoto(photo) {
-  document.getElementById("largePhoto").src = photo.src;
-  document.getElementById("photoViewer").style.display = "flex";
+  const container = photo.closest(".gallery-container");
+  const viewer = container.querySelector(".photo-viewer");
+
+  viewer.querySelector(".large-photo").src = photo.src;
+  viewer.style.display = "flex";
 }
 
-function closePhoto() {
-  document.getElementById("photoViewer").style.display = "none";
+function closePhoto(button) {
+  button.closest(".photo-viewer").style.display = "none";
 }
 </script>
 
