@@ -901,3 +901,33 @@ body {
   padding-top: 50px !important;
   margin-top: 0 !important;
 }
+
+/* Alternating Website Background Colors */
+
+#home {
+  background: #f8f9fc !important;
+}
+
+#about {
+  background: #ffffff !important;
+}
+
+#experience {
+  background: #f8f9fc !important;
+}
+
+#education {
+  background: #ffffff !important;
+}
+
+#skills {
+  background: #f8f9fc !important;
+}
+
+#travel {
+  background: #ffffff !important;
+}
+
+#contact {
+  background: #f8f9fc !important;
+}
