@@ -931,3 +931,34 @@ body {
 #contact {
   background: #f8f9fc !important;
 }
+
+/* Travel Section - Full Width White Background */
+
+#travel,
+.travel-section {
+  background: #ffffff !important;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 60px !important;
+  padding: 70px 20px 65px !important;
+}
+
+/* Make Travel Background Cover Full Screen Width */
+
+#travel {
+  width: 100vw !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: 0 !important;
+}
+
+/* Travel Content */
+
+#travel .travel-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#travel .travel-box {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb;
+}
