@@ -482,14 +482,8 @@
 </section>
     <script>
 function openPhoto(photo) {
-  const viewer = document.getElementById("photoViewer");
-  const grid = document.querySelector(".gallery-grid");
-
   document.getElementById("largePhoto").src = photo.src;
-
-  grid.parentNode.insertBefore(viewer, grid);
-
-  viewer.style.display = "block";
+  document.getElementById("photoViewer").style.display = "flex";
 }
 
 function closePhoto() {
