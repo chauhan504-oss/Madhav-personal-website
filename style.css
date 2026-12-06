@@ -1280,10 +1280,10 @@ body {
 }
 
 .footer-profile img {
-    width: 65px;
-    height: 65px;
-    min-width: 65px;
-    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    min-width: 90px;
+    border-radius: 80%;
     object-fit: cover;
     border: 2px solid #C49A45;
 }
