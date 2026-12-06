@@ -563,15 +563,24 @@ body {
     background: #ffffff;
 }
 
+
 .contact-heading {
     text-align: center;
-    margin-bottom: 55px;
+    margin-bottom: 40px;
+}
+
+.contact-heading .section-label {
+    color: #b58b49;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
 }
 
 .contact-heading h2 {
     font-size: 42px;
     color: #172033;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .contact-heading h2 span {
@@ -580,7 +589,18 @@ body {
 
 .contact-heading > p:last-child {
     color: #687386;
-    line-height: 1.7;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-card {
+    max-width: 1050px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
 }
 
 .contact-card {
