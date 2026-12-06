@@ -584,30 +584,58 @@ body {
 }
 
 .contact-card {
-    max-width: 950px;
-    margin: auto;
+    max-width: 1050px;
+    margin: 35px auto 0;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: 25px;
+    align-items: stretch;
 }
 
+
+
 .contact-item {
-    padding: 35px 25px;
-    background: #f8f9fb;
+    padding: 40px 25px;
+    background: #ffffff;
+    border: 1px solid #e8ebf0;
     border-bottom: 3px solid #b58b49;
+    border-radius: 10px;
     text-align: center;
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
 .contact-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    border-bottom-color: #172033;
+}
+
+.contact-item i {
+    font-size: 30px;
+    color: #b58b49;
+    margin-bottom: 20px;
 }
 
 .contact-item h3 {
     color: #172033;
     font-size: 18px;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
+}
+
+.contact-item p {
+    color: #687386;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.contact-item a {
+    color: #687386;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-item a:hover {
+    color: #b58b49;
 }
 
 .contact-item p {
