@@ -1110,3 +1110,29 @@ body {
 .travel-more-btn:hover {
   color: #c49a45;
 }
+.extra-place {
+  display: none !important;
+}
+
+.travel-list.show-all .extra-place {
+  display: flex !important;
+}
+
+.view-more-btn {
+  display: block;
+  margin-top: 20px;
+  padding: 13px 30px;
+  background: #c28b3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.view-more-btn:hover {
+  background: #a8752d;
+  transform: translateY(-2px);
+}
