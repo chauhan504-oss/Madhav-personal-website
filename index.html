@@ -578,5 +578,19 @@ toggleBtn.addEventListener("click", function () {
   }
 });
 </script>
+    <script>
+const wishlistBtn = document.getElementById("toggleWishlist");
+const wishlistList = document.getElementById("wishlistList");
+
+wishlistBtn.addEventListener("click", function () {
+  wishlistList.classList.toggle("show-wishlist");
+
+  if (wishlistList.classList.contains("show-wishlist")) {
+    wishlistBtn.innerHTML = "View Less ↑";
+  } else {
+    wishlistBtn.innerHTML = "View More ↓";
+  }
+});
+</script>
 </body>
 </html>
