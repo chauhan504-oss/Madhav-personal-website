@@ -1136,3 +1136,10 @@ body {
   background: #a8752d;
   transform: translateY(-2px);
 }
+.extra-wishlist-item {
+  display: none !important;
+}
+
+.travel-list.show-wishlist .extra-wishlist-item {
+  display: flex !important;
+}
