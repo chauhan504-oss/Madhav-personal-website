@@ -534,6 +534,19 @@ function closePhoto(button) {
   button.closest(".photo-viewer").style.display = "none";
 }
 </script>
+<script>
+const toggleBtn = document.getElementById("togglePlaces");
+const travelList = document.querySelector(".travel-list");
 
+toggleBtn.addEventListener("click", function () {
+  travelList.classList.toggle("show-all");
+
+  if (travelList.classList.contains("show-all")) {
+    toggleBtn.innerHTML = "View Less ↑";
+  } else {
+    toggleBtn.innerHTML = "View More ↓";
+  }
+});
+</script>
 </body>
 </html>
