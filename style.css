@@ -1287,3 +1287,26 @@ body {
     object-fit: cover;
     border: 2px solid #C49A45;
 }
+
+/* FOOTER GOLDEN TEXT */
+
+.footer-links h3,
+.footer-social h3,
+.footer-brand h2 {
+    color: #C49A45;
+}
+
+.footer-links a,
+.footer-social a,
+.footer-brand p {
+    color: #555555;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+    color: #A77C2C;
+}
+
+.footer-bottom p {
+    color: #666666;
+}
