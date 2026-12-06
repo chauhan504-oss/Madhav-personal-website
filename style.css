@@ -1271,3 +1271,19 @@ body {
     }
 
 }
+
+.footer-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.footer-profile img {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #C49A45;
+}
