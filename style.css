@@ -1110,11 +1110,11 @@ body {
 .travel-more-btn:hover {
   color: #c49a45;
 }
-.extra-place {
+.extra-travel-item {
   display: none !important;
 }
 
-.travel-list.show-all .extra-place {
+.travel-list.show-all .extra-travel-item {
   display: flex !important;
 }
 
