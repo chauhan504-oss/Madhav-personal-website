@@ -37,61 +37,34 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
+
 <style>
-/* Back to Home: available from every section and gallery */
 html {
     scroll-behavior: smooth;
 }
 
+/* Back to Home inside Navbar */
 .back-to-home {
-    position: fixed;
-    right: 25px;
-    bottom: 28px;
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    padding: 13px 19px;
-    border: 1px solid #b58b49;
-    border-radius: 30px;
-    background: #172033;
-    color: #ffffff;
+    display: none;
+    color: #b58b49 !important;
     font-size: 14px;
     font-weight: 600;
-    cursor: pointer;
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.20);
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(12px);
-    transition: opacity 0.25s ease, transform 0.25s ease,
-                visibility 0.25s ease, background 0.25s ease;
+    padding: 7px 12px;
+    border: 1px solid #b58b49;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s ease;
 }
 
 .back-to-home.show {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
+    display: inline-block;
 }
 
 .back-to-home:hover {
     background: #b58b49;
-    color: #172033;
-}
-
-.back-to-home i {
-    font-size: 15px;
-}
-
-@media (max-width: 600px) {
-    .back-to-home {
-        right: 14px;
-        bottom: 18px;
-        padding: 12px 15px;
-        font-size: 13px;
-    }
+    color: #172033 !important;
 }
 </style>
-
 </head>
 
 <body>
