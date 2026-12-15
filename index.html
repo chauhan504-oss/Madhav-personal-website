@@ -43,26 +43,51 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Back to Home inside Navbar */
+/* Floating Back to Home button */
 .back-to-home {
     display: none;
-    color: #b58b49 !important;
+    position: fixed;
+    top: 22vh;
+    left: max(18px, calc((100vw - 1100px) / 2 - 10px));
+    z-index: 9999;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 17px;
+    background: #172033;
+    color: #d5ad67 !important;
+    border: 1px solid #b58b49;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(23, 32, 51, 0.20);
     font-size: 14px;
     font-weight: 600;
-    padding: 7px 12px;
-    border: 1px solid #b58b49;
-    border-radius: 6px;
     text-decoration: none;
-    transition: 0.3s ease;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease,
+                transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .back-to-home.show {
-    display: inline-block;
+    display: inline-flex;
 }
 
 .back-to-home:hover {
     background: #b58b49;
     color: #172033 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 9px 22px rgba(23, 32, 51, 0.25);
+}
+
+.back-to-home i {
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .back-to-home {
+        top: 105px;
+        left: 14px;
+        padding: 10px 13px;
+        font-size: 12px;
+    }
 }
 </style>
 </head>
