@@ -859,17 +859,114 @@ html {
 
 </section>
    <script>
-function openPhoto(photo) {
-  const container = photo.closest(".gallery-container");
-  const viewer = container.querySelector(".photo-viewer");
 
-  viewer.querySelector(".large-photo").src = photo.src;
-  viewer.style.display = "flex";
+let currentGallery = null;
+let currentPhotoIndex = 0;
+
+function openPhoto(photo) {
+    const container = photo.closest(".gallery-container");
+    const viewer = container.querySelector(".photo-viewer");
+    const photos = container.querySelectorAll(".gallery-grid img");
+
+    currentGallery = viewer;
+    currentPhotoIndex = Array.from(photos).indexOf(photo);
+
+    // Show selected photo
+    showCurrentPhoto();
+
+    // Add navigation buttons only once
+    const content = viewer.querySelector(".photo-viewer-content");
+
+    if (!content.querySelector(".photo-prev")) {
+        const prevButton = document.createElement("button");
+        prevButton.className = "photo-prev";
+        prevButton.innerHTML = "&#10094;";
+        prevButton.setAttribute("aria-label", "Previous photo");
+        prevButton.onclick = function () {
+            changePhoto(-1);
+        };
+
+        const nextButton = document.createElement("button");
+        nextButton.className = "photo-next";
+        nextButton.innerHTML = "&#10095;";
+        nextButton.setAttribute("aria-label", "Next photo");
+        nextButton.onclick = function () {
+            changePhoto(1);
+        };
+
+        content.appendChild(prevButton);
+        content.appendChild(nextButton);
+    }
+
+    viewer.style.display = "flex";
+}
+
+function showCurrentPhoto() {
+    if (!currentGallery) return;
+
+    const container = currentGallery.closest(".gallery-container");
+    const photos = container.querySelectorAll(".gallery-grid img");
+
+    if (!photos.length) return;
+
+    const selectedPhoto = photos[currentPhotoIndex];
+    const largePhoto = currentGallery.querySelector(".large-photo");
+
+    largePhoto.src = selectedPhoto.src;
+    largePhoto.alt = selectedPhoto.alt;
+}
+
+function changePhoto(direction) {
+    if (!currentGallery) return;
+
+    const container = currentGallery.closest(".gallery-container");
+    const photos = container.querySelectorAll(".gallery-grid img");
+
+    currentPhotoIndex += direction;
+
+    if (currentPhotoIndex >= photos.length) {
+        currentPhotoIndex = 0;
+    }
+
+    if (currentPhotoIndex < 0) {
+        currentPhotoIndex = photos.length - 1;
+    }
+
+    showCurrentPhoto();
 }
 
 function closePhoto(button) {
-  button.closest(".photo-viewer").style.display = "none";
+    const viewer = button.closest(".photo-viewer");
+
+    viewer.style.display = "none";
+
+    if (currentGallery === viewer) {
+        currentGallery = null;
+        currentPhotoIndex = 0;
+    }
 }
+
+// Keyboard Navigation
+document.addEventListener("keydown", function(event) {
+
+    if (!currentGallery) return;
+
+    if (event.key === "ArrowRight") {
+        changePhoto(1);
+    }
+
+    if (event.key === "ArrowLeft") {
+        changePhoto(-1);
+    }
+
+    if (event.key === "Escape") {
+        currentGallery.style.display = "none";
+        currentGallery = null;
+        currentPhotoIndex = 0;
+    }
+
+});
+
 </script>
 <script>
 const toggleBtn = document.getElementById("togglePlaces");
